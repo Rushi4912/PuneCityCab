@@ -11,7 +11,7 @@ export function getWhatsAppUrl(phone: string, message?: string): string {
   const msg = message
     ? encodeURIComponent(message)
     : encodeURIComponent(
-        "Hello, I would like to book a cab from Pune City Cab."
+        "Hello, I would like to book a cab from Pravaah Cabs."
       );
   return `https://wa.me/${clean}?text=${msg}`;
 }

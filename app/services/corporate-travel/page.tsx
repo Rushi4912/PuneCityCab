@@ -6,7 +6,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "Corporate Cab Service Pune — Employee Transport | Pune City Cab",
+  title: "Corporate Cab Service Pune — Employee Transport | Pravaah Cabs",
   description:
     "Dedicated corporate cab service in Pune for employee commute, client transfers and business events. Monthly billing, GST invoices and priority support.",
   alternates: { canonical: "/services/corporate-travel" },

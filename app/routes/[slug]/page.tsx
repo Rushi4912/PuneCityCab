@@ -20,7 +20,7 @@ export async function generateMetadata(
   const route = popularRoutes.find((r) => r.slug === slug);
   if (!route) return {};
   return {
-    title: `${route.from} to ${route.to} Cab — Book Taxi | Pune City Cab`,
+    title: `${route.from} to ${route.to} Cab — Book Taxi | Pravaah Cabs`,
     description: `Book a cab from ${route.from} to ${route.to}. ${route.distance}, ${route.duration}. Starting ₹${route.startingPrice}. Fixed fare, experienced driver. Call +91 9307759306.`,
     alternates: { canonical: `/routes/${slug}` },
   };
@@ -140,7 +140,7 @@ export default async function RouteDetailPage({ params }: Props) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-10 mt-8">
               <div>
                 <p className="text-slate-600 leading-relaxed">
-                  Are you planning a trip from <strong className="text-[#0F172A]">{route.from} to {route.to}</strong>? Whether you are traveling for business, a weekend getaway, or a family vacation, finding the right mode of transportation is essential. Pune City Cab offers a premium, reliable, and comfortable taxi service that ensures you reach your destination safely and on time. Our outstation cab service is designed to provide you with a hassle-free experience from start to finish.
+                  Are you planning a trip from <strong className="text-[#0F172A]">{route.from} to {route.to}</strong>? Whether you are traveling for business, a weekend getaway, or a family vacation, finding the right mode of transportation is essential. Pravaah Cabs offers a premium, reliable, and comfortable taxi service that ensures you reach your destination safely and on time. Our outstation cab service is designed to provide you with a hassle-free experience from start to finish.
                 </p>
                 <p className="text-slate-600 leading-relaxed mt-4">
                   The journey from {route.from} to {route.to} is a popular route, and we have years of experience navigating it. With our professional drivers at the helm, you can sit back, relax, and enjoy the scenic views along the way. We take pride in our transparent pricing, ensuring that the fare of <strong className="text-[#0F172A]">₹{route.startingPrice.toLocaleString("en-IN")}</strong> is highly competitive without any hidden charges.
@@ -159,9 +159,9 @@ export default async function RouteDetailPage({ params }: Props) {
               Our drivers are well-versed with the best and fastest routes, avoiding congested areas whenever possible. We recommend starting your journey early in the morning or during non-peak hours to experience the smoothest ride. Along the highway, there are plenty of excellent dhabas and rest stops where you can take a quick break, grab a meal, and freshen up.
             </p>
 
-            <h3 className="text-2xl font-bold mt-12 mb-4">Why Choose Pune City Cab for this Journey?</h3>
+            <h3 className="text-2xl font-bold mt-12 mb-4">Why Choose Pravaah Cabs for this Journey?</h3>
             <p className="text-slate-600 leading-relaxed mb-4">
-              When booking a cab from {route.from} to {route.to}, safety, comfort, and reliability are paramount. Here is why thousands of customers trust Pune City Cab for their intercity travel:
+              When booking a cab from {route.from} to {route.to}, safety, comfort, and reliability are paramount. Here is why thousands of customers trust Pravaah Cabs for their intercity travel:
             </p>
             <ul className="list-disc pl-6 space-y-3 mt-4 mb-10 text-slate-600">
               <li><strong className="text-[#0F172A]">Well-Maintained Fleet:</strong> Choose from a wide variety of vehicles including comfortable Sedans, spacious SUVs, and premium Innovas. All our cars are regularly serviced, sanitized, and equipped with air conditioning.</li>
@@ -187,7 +187,7 @@ export default async function RouteDetailPage({ params }: Props) {
 
             <h3 className="text-2xl font-bold mt-12 mb-4">How to Book Your Outstation Taxi</h3>
             <p className="text-slate-600 leading-relaxed">
-              Booking your taxi from {route.from} to {route.to} with Pune City Cab is incredibly straightforward. You can give us a call directly at <strong className="text-[#0F172A]">{siteConfig.phone}</strong>, send us a message on WhatsApp, or fill out our online inquiry form. Our team will instantly confirm your booking and share the driver and vehicle details well in advance of your departure.
+              Booking your taxi from {route.from} to {route.to} with Pravaah Cabs is incredibly straightforward. You can give us a call directly at <strong className="text-[#0F172A]">{siteConfig.phone}</strong>, send us a message on WhatsApp, or fill out our online inquiry form. Our team will instantly confirm your booking and share the driver and vehicle details well in advance of your departure.
             </p>
             <p className="text-slate-600 leading-relaxed mt-4">
               Experience the gold standard in outstation travel. Book your ride today and enjoy a seamless, comfortable, and memorable journey from {route.from} to {route.to}.

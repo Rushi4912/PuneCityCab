@@ -7,7 +7,7 @@ import { MessageCircle } from "lucide-react";
 export function WhatsAppButton() {
   const url = getWhatsAppUrl(
     siteConfig.whatsapp,
-    "Hello, I would like to book a cab from Pune City Cab."
+    "Hello, I would like to book a cab from Pravaah Cabs."
   );
 
   return (

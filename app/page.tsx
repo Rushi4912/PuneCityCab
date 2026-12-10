@@ -13,7 +13,7 @@ import { BlogSection } from "@/components/sections/BlogSection";
 import { CtaBanner } from "@/components/sections/CtaBanner";
 
 export const metadata: Metadata = {
-  title: "Pune City Cab — Premium Cab Service in Pune | 24/7 Airport Taxi",
+  title: "Pravaah Cabs — Premium Cab Service in Pune | 24/7 Airport Taxi",
   description:
     "Book a reliable cab in Pune for airport transfers, outstation trips, local taxi and corporate travel. 15+ years of trusted service. Call +91 9307759306.",
   alternates: {

@@ -17,7 +17,7 @@ const categoryColors: Record<string, string> = {
 function getFleetWhatsApp(name: string) {
   const clean = siteConfig.whatsapp.replace(/\D/g, "");
   const msg = encodeURIComponent(
-    `Hello, I would like to book a ${name} from Pune City Cab.`
+    `Hello, I would like to book a ${name} from Pravaah Cabs.`
   );
   return `https://wa.me/${clean}?text=${msg}`;
 }

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
   return {
-    title: `${post.title} | Pune City Cab Blog`,
+    title: `${post.title} | Pravaah Cabs Blog`,
     description: post.excerpt,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: { title: post.title, description: post.excerpt, type: "article" },
@@ -45,8 +45,8 @@ export default async function BlogPostPage({ params }: Props) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    author: { "@type": "Organization", name: "Pune City Cab" },
-    publisher: { "@type": "Organization", name: "Pune City Cab" },
+    author: { "@type": "Organization", name: "Pravaah Cabs" },
+    publisher: { "@type": "Organization", name: "Pravaah Cabs" },
   };
 
   return (
@@ -123,7 +123,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <li>Clean and air-conditioned vehicles</li>
               </ul>
               <p>
-                Pune City Cab checks all of these boxes. With 15+ years in the
+                Pravaah Cabs checks all of these boxes. With 15+ years in the
                 business and 5,000+ happy customers, we are Pune&apos;s trusted
                 choice for every type of journey.
               </p>

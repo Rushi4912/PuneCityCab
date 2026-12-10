@@ -5,9 +5,9 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { faqs } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "FAQ — Frequently Asked Questions | Pune City Cab",
+  title: "FAQ — Frequently Asked Questions | Pravaah Cabs",
   description:
-    "Find answers to common questions about Pune City Cab — pricing, booking, cancellation policy, GST invoices, women's safety and more.",
+    "Find answers to common questions about Pravaah Cabs — pricing, booking, cancellation policy, GST invoices, women's safety and more.",
   alternates: { canonical: "/faq" },
 };
 

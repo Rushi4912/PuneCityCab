@@ -6,7 +6,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "Airport Taxi Pune — Pune Airport Cab Service | Pune City Cab",
+  title: "Airport Taxi Pune — Pune Airport Cab Service | Pravaah Cabs",
   description:
     "Reliable airport taxi service in Pune. Fixed fare airport cab with flight tracking, meet & greet and 24/7 availability. Book your Pune airport transfer now.",
   alternates: { canonical: "/services/airport-taxi" },

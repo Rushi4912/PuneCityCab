@@ -8,9 +8,9 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "About Pune City Cab — 15+ Years of Trusted Cab Service in Pune",
+  title: "About Pravaah Cabs — 15+ Years of Trusted Cab Service in Pune",
   description:
-    "Learn about Pune City Cab — Pune's most trusted cab service since 2010. Professional drivers, GPS-tracked vehicles and transparent pricing across Pune.",
+    "Learn about Pravaah Cabs — Pune's most trusted cab service since 2010. Professional drivers, GPS-tracked vehicles and transparent pricing across Pune.",
   alternates: { canonical: "/about" },
 };
 
@@ -52,7 +52,7 @@ export default function AboutPage() {
             </h1>
             <p className="text-[#6B7280] text-lg leading-relaxed">
               Built on reliability, transparency and a genuine commitment to
-              passenger safety — Pune City Cab has been serving the city for over
+              passenger safety — Pravaah Cabs has been serving the city for over
               15 years, one comfortable ride at a time.
             </p>
           </div>
@@ -66,7 +66,7 @@ export default function AboutPage() {
             <div className="relative h-80 lg:h-[460px] rounded-2xl overflow-hidden">
               <Image
                 src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80&auto=format&fit=crop"
-                alt="Pune City Cab team and fleet"
+                alt="Pravaah Cabs team and fleet"
                 fill
                 className="object-cover"
                 loading="lazy"
@@ -80,7 +80,7 @@ export default function AboutPage() {
                 className="mb-6"
               />
               <p className="text-[#6B7280] text-sm leading-relaxed mb-4">
-                Pune City Cab was founded in 2010 with a single vehicle and a clear
+                Pravaah Cabs was founded in 2010 with a single vehicle and a clear
                 vision: to give Pune residents a cab service they could actually
                 trust. A service that showed up on time, charged what it quoted
                 and treated every passenger with respect.

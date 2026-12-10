@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Pune City Cab",
-  description: "Privacy Policy for Pune City Cab — how we collect, use and protect your personal information.",
+  title: "Privacy Policy | Pravaah Cabs",
+  description: "Privacy Policy for Pravaah Cabs — how we collect, use and protect your personal information.",
   alternates: { canonical: "/privacy-policy" },
 };
 

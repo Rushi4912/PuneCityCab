@@ -61,7 +61,7 @@ export function WhyChooseUs() {
           <div className="lg:w-80 flex-shrink-0">
             <SectionHeading
               eyebrow="Why Us"
-              title="The Pune City Cab Difference"
+              title="The Pravaah Cabs Difference"
               subtitle="Thousands of customers choose us month after month because we consistently deliver what we promise."
             />
           </div>

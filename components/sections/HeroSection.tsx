@@ -91,7 +91,7 @@ export function HeroSection() {
               <a
                 href={getWhatsApp(
                   siteConfig.whatsapp,
-                  "Hello, I would like to book a cab from Pune City Cab."
+                  "Hello, I would like to book a cab from Pravaah Cabs."
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cancellation Policy | Pune City Cab",
-  description: "Understand Pune City Cab's cancellation and refund policy before booking your cab.",
+  title: "Cancellation Policy | Pravaah Cabs",
+  description: "Understand Pravaah Cabs's cancellation and refund policy before booking your cab.",
   alternates: { canonical: "/cancellation-policy" },
 };
 

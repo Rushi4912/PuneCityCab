@@ -81,7 +81,7 @@ export function Navbar() {
             </span>
             <div className="flex flex-col leading-none">
               <span className="text-[#0F172A] font-bold text-[15px] tracking-tight">
-                Pune City Cab
+                Pravaah Cabs
               </span>
               <span className="text-[#6B7280] text-[10px] font-medium tracking-wide hidden sm:block">
                 Premium Cab Service

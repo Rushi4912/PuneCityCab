@@ -16,7 +16,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 export const metadata: Metadata = {
   title: "Cab Services in Pune — Airport, Outstation, Local & Corporate",
   description:
-    "Explore all cab services offered by Pune City Cab — airport transfers, outstation trips, local taxi, corporate travel, hourly rental and wedding car service.",
+    "Explore all cab services offered by Pravaah Cabs — airport transfers, outstation trips, local taxi, corporate travel, hourly rental and wedding car service.",
   alternates: { canonical: "/services" },
 };
 

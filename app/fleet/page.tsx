@@ -8,13 +8,13 @@ import { siteConfig } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Cab Fleet in Pune — Sedan, SUV, Innova & Tempo Traveller",
   description:
-    "View Pune City Cab's complete fleet — Sedan, Ertiga, Innova, SUV, Tempo Traveller and Luxury Sedan. All AC, sanitized and GPS-tracked.",
+    "View Pravaah Cabs's complete fleet — Sedan, Ertiga, Innova, SUV, Tempo Traveller and Luxury Sedan. All AC, sanitized and GPS-tracked.",
   alternates: { canonical: "/fleet" },
 };
 
 function getFleetWhatsApp(name: string) {
   const clean = siteConfig.whatsapp.replace(/\D/g, "");
-  const msg = encodeURIComponent(`Hello, I would like to book a ${name} from Pune City Cab.`);
+  const msg = encodeURIComponent(`Hello, I would like to book a ${name} from Pravaah Cabs.`);
   return `https://wa.me/${clean}?text=${msg}`;
 }
 

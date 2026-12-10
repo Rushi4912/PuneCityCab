@@ -7,7 +7,7 @@ import { getWhatsAppUrl } from "@/lib/utils";
 export function StickyCallButton() {
   const waUrl = getWhatsAppUrl(
     siteConfig.whatsapp,
-    "Hello, I would like to book a cab from Pune City Cab."
+    "Hello, I would like to book a cab from Pravaah Cabs."
   );
 
   return (
@@ -16,7 +16,7 @@ export function StickyCallButton() {
         href={waUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Pune City Cab"
+        aria-label="WhatsApp Pravaah Cabs"
         className="flex-1 bg-[#25D366] text-white flex flex-col items-center justify-center gap-0.5 py-2.5 font-semibold text-xs hover:bg-[#128C7E] transition-colors"
       >
         <MessageCircle className="w-5 h-5" />
@@ -24,7 +24,7 @@ export function StickyCallButton() {
       </a>
       <a
         href={`tel:${siteConfig.phone}`}
-        aria-label="Call Pune City Cab"
+        aria-label="Call Pravaah Cabs"
         className="flex-1 bg-[#0F172A] text-white flex flex-col items-center justify-center gap-0.5 py-2.5 font-semibold text-xs hover:bg-[#1E293B] transition-colors"
       >
         <Phone className="w-5 h-5 text-[#FBBF24]" />

@@ -51,7 +51,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Pune City Cab — Premium Cab Service in Pune",
+        alt: "Pravaah Cabs — Premium Cab Service in Pune",
       },
     ],
   },
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     title: `${siteConfig.name} — Premium Cab Service in Pune`,
     description: siteConfig.description,
     images: ["/og-image.jpg"],
-    creator: "@punecitycab",
+    creator: "@pravaahcabs",
   },
   alternates: {
     canonical: siteConfig.url,

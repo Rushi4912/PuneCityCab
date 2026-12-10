@@ -10,13 +10,13 @@ import type {
 } from "@/lib/types";
 
 export const siteConfig: SiteConfig = {
-  name: "Pune City Cab",
+  name: "Pravaah Cabs",
   tagline: "Premium Cab Service in Pune",
   description:
     "Reliable, comfortable and affordable cab service in Pune. Airport transfers, outstation trips, local taxi and corporate travel — available 24/7.",
   phone: "+919307759306",
   whatsapp: "+919307759306",
-  email: "info@punecitycab.com",
+  email: "info@pravaahcabs.com",
   address: {
     street: "Shop No 2, 7th Floor, Bhama Centre, Near Bhujbal Chowk",
     city: "Wakad, Pune",
@@ -26,11 +26,11 @@ export const siteConfig: SiteConfig = {
   },
   hours: "24 Hours, 7 Days a Week",
   social: {
-    facebook: "https://facebook.com/punecitycab",
-    instagram: "https://instagram.com/punecitycab",
-    twitter: "https://twitter.com/punecitycab",
+    facebook: "https://facebook.com/pravaahcabs",
+    instagram: "https://instagram.com/pravaahcabs",
+    twitter: "https://twitter.com/pravaahcabs",
   },
-  url: "https://www.punecitycab.com",
+  url: "https://www.pravaahcabs.com",
 };
 
 export const services: Service[] = [
@@ -689,7 +689,7 @@ export const testimonials: Testimonial[] = [
     location: "Wakad, Pune",
     rating: 5,
     review:
-      "We have been using Pune City Cab for corporate employee transport for over a year. Reliable, professional and billing is always clean. Our team trusts them completely.",
+      "We have been using Pravaah Cabs for corporate employee transport for over a year. Reliable, professional and billing is always clean. Our team trusts them completely.",
     date: "March 2025",
     tripType: "Corporate Travel",
   },
@@ -733,7 +733,7 @@ export const faqs: FaqItem[] = [
   {
     question: "Which is the best cab service in Pune?",
     answer:
-      "Pune City Cab is widely recognized as one of Pune's most reliable cab services. With 15+ years of experience, 50+ professional drivers and 5000+ happy customers, we offer unmatched comfort, transparency and punctuality for airport transfers, outstation trips and local rides.",
+      "Pravaah Cabs is widely recognized as one of Pune's most reliable cab services. With 15+ years of experience, 50+ professional drivers and 5000+ happy customers, we offer unmatched comfort, transparency and punctuality for airport transfers, outstation trips and local rides.",
     category: "General",
   },
   {
@@ -755,7 +755,7 @@ export const faqs: FaqItem[] = [
     category: "Pricing",
   },
   {
-    question: "Is Pune City Cab pet-friendly?",
+    question: "Is Pravaah Cabs pet-friendly?",
     answer:
       "Yes, we accommodate pets in select vehicles. Please inform us at the time of booking so we can arrange a suitable cab. A small cleaning charge may apply.",
     category: "General",

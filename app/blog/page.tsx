@@ -9,7 +9,7 @@ import { blogPosts } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Travel Blog — Pune Cab Tips, Guides & Destination Stories",
   description:
-    "Read Pune City Cab's travel blog — tips for airport travel, best weekend destinations near Pune, Pune to Mumbai comparison and taxi booking guides.",
+    "Read Pravaah Cabs's travel blog — tips for airport travel, best weekend destinations near Pune, Pune to Mumbai comparison and taxi booking guides.",
   alternates: { canonical: "/blog" },
 };
 

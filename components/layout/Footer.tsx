@@ -62,7 +62,7 @@ export function Footer() {
               </span>
               <div className="flex flex-col leading-none">
                 <span className="text-white font-bold text-[15px] tracking-tight">
-                  Pune City Cab
+                  Pravaah Cabs
                 </span>
                 <span className="text-slate-400 text-[10px] font-medium tracking-wide">
                   Premium Cab Service
@@ -94,7 +94,7 @@ export function Footer() {
                 <span className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center group-hover:bg-[#FBBF24]/10 transition-colors">
                   <Mail className="w-4 h-4" />
                 </span>
-                info@punecitycab.com
+                info@pravaahcabs.com
               </a>
               <div className="flex items-start gap-3 text-sm text-slate-300">
                 <span className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -258,7 +258,7 @@ export function Footer() {
       <div className="border-t border-white/5">
         <div className="container py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-slate-500 text-xs text-center sm:text-left">
-            &copy; {new Date().getFullYear()} Pune City Cab. All rights
+            &copy; {new Date().getFullYear()} Pravaah Cabs. All rights
             reserved.
           </p>
           <p className="text-slate-600 text-xs">

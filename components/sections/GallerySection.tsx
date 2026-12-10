@@ -37,7 +37,7 @@ export function GallerySection() {
             >
               <Image
                 src={src}
-                alt={`Pune City Cab Fleet Vehicle ${idx + 1}`}
+                alt={`Pravaah Cabs Fleet Vehicle ${idx + 1}`}
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"

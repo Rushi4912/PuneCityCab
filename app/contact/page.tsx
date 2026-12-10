@@ -116,7 +116,7 @@ export default function ContactPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Pune City Cab location on Google Maps"
+                  title="Pravaah Cabs location on Google Maps"
                 />
               </div>
             </div>

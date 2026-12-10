@@ -6,7 +6,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "Outstation Cab Pune — One Way & Round Trip | Pune City Cab",
+  title: "Outstation Cab Pune — One Way & Round Trip | Pravaah Cabs",
   description:
     "Book outstation cab from Pune for one-way and round trips to Mumbai, Nashik, Shirdi, Mahabaleshwar and more. Experienced drivers, transparent pricing.",
   alternates: { canonical: "/services/outstation-taxi" },
