@@ -53,7 +53,7 @@ export default function CancellationPolicyPage() {
             <h2 className="text-lg font-bold text-[#0F172A] mb-3">How to Cancel</h2>
             <p>
               To cancel a booking, call us at{" "}
-              <a href="tel:+919307759306" className="text-[#FBBF24] hover:underline">+91 93077 59306</a>{" "}
+              <a href={`tel:${siteConfig.phone}`} className="text-[#FBBF24] hover:underline">+91 9307759306</a>{" "}
               or WhatsApp us with your booking details. Cancellations are accepted only via direct communication with our team.
             </p>
           </section>

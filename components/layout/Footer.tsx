@@ -84,7 +84,7 @@ export function Footer() {
                 <span className="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center group-hover:bg-[#FBBF24]/10 transition-colors">
                   <Phone className="w-4 h-4" />
                 </span>
-                +91 95036 20603
+                +91 9307759306
               </a>
               <a
                 href={`mailto:${siteConfig.email}`}

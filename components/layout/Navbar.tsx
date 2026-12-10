@@ -153,7 +153,7 @@ export function Navbar() {
               aria-label="Call us"
             >
               <Phone className="w-4 h-4" />
-              <span>+91 95036 20603</span>
+              <span>+91 9307759306</span>
             </a>
             <Link
               href="/contact"

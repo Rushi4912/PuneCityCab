@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
               </a>{" "}
               or call{" "}
               <a href={`tel:${siteConfig.phone}`} className="text-[#FBBF24] hover:underline">
-                +91 95036 20603
+                +91 9307759306
               </a>.
             </p>
           </section>

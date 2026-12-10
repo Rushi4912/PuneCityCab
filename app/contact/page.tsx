@@ -13,7 +13,7 @@ const contactDetails = [
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 95036 20603",
+    value: "+91 9307759306",
     href: `tel:${siteConfig.phone}`,
   },
   {

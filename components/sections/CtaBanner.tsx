@@ -25,7 +25,7 @@ export function CtaBanner() {
             className="inline-flex items-center gap-2.5 bg-[#FBBF24] text-[#0F172A] font-bold text-base px-8 py-4 rounded-xl hover:bg-[#F59E0B] transition-all duration-200 active:scale-[0.98] shadow-lg"
           >
             <Phone className="w-5 h-5" />
-            Call +91 95036 20603
+            Call +91 9307759306
           </a>
           <a
             href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent("Hello, I would like to book a cab.")}`}
