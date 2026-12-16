@@ -1,3 +1,5 @@
+
+import { siteConfig } from "@/lib/data/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
