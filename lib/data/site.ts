@@ -18,11 +18,11 @@ export const siteConfig: SiteConfig = {
   whatsapp: "+919307759306",
   email: "info@pravaahcabs.com",
   address: {
-    street: "Shop No 2, 7th Floor, Bhama Centre, Near Bhujbal Chowk",
-    city: "Wakad, Pune",
+    street: "Shop No. 1, Sairaj Apartment, Sr. No. 45, Hinjewadi–Marunji Road",
+    city: "Marunji, Pune",
     state: "Maharashtra",
     zip: "411057",
-    full: "Shop No 2, 7th Floor, Bhama Centre, Near Bhujbal Chowk, Wakad, Pune, Maharashtra 411057",
+    full: "Shop No. 1, Sairaj Apartment, Sr. No. 45, Hinjewadi–Marunji Road, Near Alard College, Marunji, Pune, Maharashtra 411057.",
   },
   hours: "24 Hours, 7 Days a Week",
   social: {
